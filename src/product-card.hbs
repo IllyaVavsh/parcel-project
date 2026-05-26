@@ -1,0 +1,8 @@
+{{#each this}}
+<div class="product-card" style="border: 1px solid #ccc; padding: 10px; margin-bottom: 10px;">
+  <h3>{{name}}</h3>
+  <p><b>Ціна:</b> ${{price}}</p>
+  <p>{{description}}</p>
+  <button class="delete-btn" data-id="{{id}}">Видалити</button>
+</div>
+{{/each}}
